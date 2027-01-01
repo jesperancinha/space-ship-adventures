@@ -19,7 +19,7 @@ application {
 repositories {
     mavenCentral()
 }
-val kotestVersion = "6.0.7"
+val kotestVersion = "6.3.0"
 dependencies {
     implementation(libs.ktor.serialization.kotlinx.json)
     implementation(libs.ktor.server.content.negotiation)
@@ -59,7 +59,7 @@ dependencies {
     ksp("io.arrow-kt:arrow-optics-ksp-plugin:2.2.1.1")
 
     testImplementation("io.insert-koin:koin-test:4.1.1")
-    testImplementation(platform("org.junit:junit-bom:6.0.2"))
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter-api")
     testImplementation("org.junit.jupiter:junit-jupiter-engine")
     testImplementation("org.junit.platform:junit-platform-launcher")
